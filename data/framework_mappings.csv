@@ -1,0 +1,14 @@
+framework,reference,topic,related_control_ids,notes
+ISO/IEC 27001:2022,A.5.15,Access control,IAM-01;IAM-02,Illustrative mapping; validate applicability and exact wording against licensed standard.
+ISO/IEC 27001:2022,A.5.18,Access rights,IAM-01;IAM-02,Illustrative mapping; not a compliance determination.
+ISO/IEC 27001:2022,A.8.2,Privileged access rights,IAM-02,Illustrative mapping.
+ISO/IEC 27001:2022,A.8.8,Management of technical vulnerabilities,VUL-01;PAT-01,Illustrative mapping.
+ISO/IEC 27001:2022,A.8.13,Information backup,BKP-01,Illustrative mapping.
+ISO/IEC 27001:2022,A.8.15,Logging,MON-01,Illustrative mapping.
+ISO/IEC 27001:2022,A.8.32,Change management,CHG-01,Illustrative mapping.
+NIST CSF 2.0,PR.AA,Identity management authentication and access control,IAM-01;IAM-02,High-level informative mapping.
+NIST CSF 2.0,PR.PS,Platform security,CHG-01;VUL-01;PAT-01,High-level informative mapping.
+NIST CSF 2.0,DE.CM,Continuous monitoring,MON-01,High-level informative mapping.
+NIST CSF 2.0,GV.SC,Cybersecurity supply chain risk management,TPR-01,High-level informative mapping.
+COBIT 2019,APO12,Managed Risk,VUL-01;TPR-01,Illustrative mapping; confirm detailed practice alignment.
+COBIT 2019,DSS05,Managed Security Services,IAM-02;MON-01;CLD-01,Illustrative mapping.

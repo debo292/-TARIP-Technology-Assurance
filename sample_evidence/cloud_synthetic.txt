@@ -1,0 +1,7 @@
+SYNTHETIC CLOUD CONFIGURATION SCENARIO
+Cloud platform: ExampleCloud production subscription
+Storage encryption: Enabled on sampled storage accounts.
+Public access: One storage resource flagged as publicly accessible by the posture report.
+Privileged access: Two standing administrator assignments identified.
+Logging: Activity logging enabled; retention period not shown in supplied extract.
+Exceptions: No approved risk acceptance was attached to the public access finding.

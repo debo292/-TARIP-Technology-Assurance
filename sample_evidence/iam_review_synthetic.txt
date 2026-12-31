@@ -1,0 +1,9 @@
+SYNTHETIC BANKING SCENARIO — NOT REAL ORGANISATIONAL EVIDENCE
+Review period: Q3 2026
+Application: Retail Banking Operations Portal
+Population reported by application owner: 248 user accounts
+Review completed: 15 October 2026
+Reviewer: Application Owner
+Exceptions: 3 accounts were marked for removal. Two removal tickets show completion after 12 business days.
+One contractor account has no recorded manager confirmation in the review export.
+The export does not include a source-system timestamp or a reconciliation to the HR joiner-mover-leaver population.

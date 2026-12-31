@@ -1,0 +1,12 @@
+{
+  "name": "Synthetic Customer Support Assistant",
+  "owner": "Digital Channels",
+  "purpose": "Draft responses to customer service queries",
+  "use_case": "Customer support knowledge retrieval",
+  "data_sensitivity": "Confidential",
+  "autonomy": "Semi-autonomous",
+  "human_oversight": "Agent approval required before external response",
+  "third_party_model": "Yes",
+  "monitoring": "Monthly sample review",
+  "incident_process": "Draft process only"
+}
