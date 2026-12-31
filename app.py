@@ -20,44 +20,126 @@ controls=pd.read_csv(CONTROL_PATH).fillna("")
 frameworks=pd.read_csv(FRAMEWORK_PATH).fillna("")
 
 
+
 st.markdown("""
 <style>
 :root {
     --navy: #17365D;
     --blue: #2878B5;
     --ink: #1F2937;
-    --muted: #64748B;
+    --secondary: #475569;
     --border: #DCE3EB;
 }
 
-.stApp, [data-testid="stAppViewContainer"] {
-    background: #FFFFFF;
-    color: var(--ink);
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background: #FFFFFF !important;
+    color: var(--ink) !important;
 }
 
-.block-container {
-    padding-top: 1.6rem;
-    padding-bottom: 2.4rem;
-    max-width: 1440px;
+/* Main text */
+.stMarkdown, .stMarkdown p,
+.stMarkdown li, .stMarkdown span,
+h1, h2, h3, h4,
+label, legend {
+    color: var(--ink) !important;
 }
 
+/* Captions and secondary information */
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p,
+.stCaption, small {
+    color: var(--secondary) !important;
+    opacity: 1 !important;
+}
+
+/* Sidebar */
 [data-testid="stSidebar"] {
-    background: #F5F7FA;
+    background: #F5F7FA !important;
     border-right: 1px solid var(--border);
 }
 
+[data-testid="stSidebar"] * {
+    color: #334155 !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stSidebar"] h1 {
+    color: var(--navy) !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    font-weight: 500;
+}
+
+/* Metric cards */
 [data-testid="stMetric"] {
-    background: #FFFFFF;
+    background: #FFFFFF !important;
     border: 1px solid var(--border);
     padding: 16px;
     border-radius: 10px;
-    box-shadow: 0 1px 2px rgba(15,23,42,.04);
 }
 
-[data-testid="stMetricValue"] {
-    color: var(--navy);
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] * {
+    color: #475569 !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] * {
+    color: var(--navy) !important;
     font-weight: 700;
 }
+
+/* Inputs and dropdowns */
+.stTextInput label,
+.stTextArea label,
+.stSelectbox label,
+.stMultiSelect label,
+.stNumberInput label,
+.stSlider label,
+.stRadio label {
+    color: var(--ink) !important;
+}
+
+input, textarea {
+    color: var(--ink) !important;
+    background: #FFFFFF !important;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button,
+[data-testid="stFormSubmitButton"] > button {
+    background: var(--navy) !important;
+    color: #FFFFFF !important;
+    border: 1px solid var(--navy) !important;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+[data-testid="stFormSubmitButton"] > button:hover {
+    background: var(--blue) !important;
+    border-color: var(--blue) !important;
+    color: #FFFFFF !important;
+}
+
+/* Tables and expanders */
+[data-testid="stDataFrame"],
+[data-testid="stExpander"] {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+hr {
+    border-color: var(--border);
+}
+</style>
+""", unsafe_allow_html=True)
+
 
 .stButton > button,
 .stDownloadButton > button,
