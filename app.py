@@ -19,10 +19,76 @@ init_db()
 controls=pd.read_csv(CONTROL_PATH).fillna("")
 frameworks=pd.read_csv(FRAMEWORK_PATH).fillna("")
 
-st.markdown("""<style>
-.block-container{padding-top:1.6rem;padding-bottom:2rem}
-[data-testid="stMetric"]{background:rgba(128,128,128,.08);padding:12px;border-radius:10px}
-</style>""",unsafe_allow_html=True)
+
+st.markdown("""
+<style>
+:root {
+    --navy: #17365D;
+    --blue: #2878B5;
+    --ink: #1F2937;
+    --muted: #64748B;
+    --border: #DCE3EB;
+}
+
+.stApp, [data-testid="stAppViewContainer"] {
+    background: #FFFFFF;
+    color: var(--ink);
+}
+
+.block-container {
+    padding-top: 1.6rem;
+    padding-bottom: 2.4rem;
+    max-width: 1440px;
+}
+
+[data-testid="stSidebar"] {
+    background: #F5F7FA;
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border: 1px solid var(--border);
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 1px 2px rgba(15,23,42,.04);
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.stButton > button,
+.stDownloadButton > button,
+[data-testid="stFormSubmitButton"] > button {
+    background: var(--navy);
+    color: #FFFFFF;
+    border: 1px solid var(--navy);
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+[data-testid="stFormSubmitButton"] > button:hover {
+    background: var(--blue);
+    color: #FFFFFF;
+    border-color: var(--blue);
+}
+
+[data-testid="stDataFrame"],
+[data-testid="stExpander"] {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+hr {
+    border-color: var(--border);
+}
+</style>
+""", unsafe_allow_html=True)
+
 
 st.sidebar.markdown("# 🛡️ TARIP")
 st.sidebar.caption(f"Technology Assurance & Risk Intelligence Platform · v{VERSION}")
