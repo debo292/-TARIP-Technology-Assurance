@@ -19,8 +19,6 @@ init_db()
 controls=pd.read_csv(CONTROL_PATH).fillna("")
 frameworks=pd.read_csv(FRAMEWORK_PATH).fillna("")
 
-
-
 st.markdown("""
 <style>
 :root {
@@ -137,6 +135,7 @@ input, textarea {
 hr {
     border-color: var(--border);
 }
+
 </style>
 """, unsafe_allow_html=True)
 
